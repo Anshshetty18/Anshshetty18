@@ -5,8 +5,8 @@ Welcome to my GitHub profile!
 
 ## 🧐 About Me
 - 🎓 Student at **PES University E-City, Bangalore**
-- 🌱 Currently learning: **DSA**, **Next.js**, and building my **portfolio using Next.js**
-- 📫 How to reach me: **anshtshetty@gmail.com** *(or replace with your preferred email)*
+- 🌱 Currently learning: **DSA**
+- 📫 How to reach me: **shettyansh7@gmail.com** *(or replace with your preferred email)*
 
 ---
 
@@ -46,8 +46,8 @@ Welcome to my GitHub profile!
 
 ## 📊 GitHub Stats
 
-![Ansh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=anshtshetty&show_icons=true&theme=tokyonight)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anshtshetty&layout=compact&theme=tokyonight)
+![Ansh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Anshshetty18&show_icons=true&theme=tokyonight)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Anshshetty18&layout=compact&theme=tokyonight)
 
 ---
 

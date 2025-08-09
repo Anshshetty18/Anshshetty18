@@ -6,7 +6,7 @@ Welcome to my GitHub profile!
 ## 🧐 About Me
 - 🎓 Student at **PES University E-City, Bangalore**
 - 🌱 Currently learning: **DSA**
-- 📫 How to reach me: **shettyansh7@gmail.com** *(or replace with your preferred email)*
+- 📫 How to reach me: **shettyansh7@gmail.com** 
 
 ---
 
